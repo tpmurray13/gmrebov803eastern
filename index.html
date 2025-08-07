@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Broker's Opinion of Value - Full Analysis: 803 S Eastern Blvd</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f5f5f4;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        
+        @media print {
+            body {
+                font-family: 'Times New Roman', serif;
+                background-color: #fff;
+            }
+            header, footer, #main-nav {
+                display: none !important;
+            }
+            main {
+                padding: 0 !important;
+                margin: 0 !important;
+            }
+            section {
+                margin-bottom: 2rem !important;
+                page-break-inside: avoid;
+            }
+            .grid {
+                display: block !important;
+            }
+            .bg-white, .valuation-card {
+                box-shadow: none !important;
+                border: 1px solid #ccc;
+                margin-bottom: 1rem;
+            }
+            .valuation-card {
+                 border-left-width: 4px;
+            }
+            h1, h2, h3 {
+                color: #000 !important;
+            }
+            .text-sky-700, .text-red-600, .text-green-600 {
+                color: #000 !important;
+            }
+            p {
+                font-size: 12pt;
+            }
+            .chart-container, .photo-container {
+                page-break-inside: avoid;
+            }
+            a {
+                text-decoration: none;
+                color: inherit;
+            }
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div>
+                    <h1 class="text-xl md:text-2xl font-bold text-gray-900">Broker's Opinion of Value</h1>
+                    <p class="text-sm text-gray-500">Full Analysis - 803 S Eastern Blvd, Fayetteville, NC</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto p-4 sm:p-6 lg:p-8">
+        
+        <section id="summary" class="mb-12 scroll-mt-24">
+            <h2 class="text-2xl font-bold mb-4">Property Summary</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <div class="bg-white p-6 rounded-lg shadow">
+                         <h3 class="text-lg font-semibold mb-2">Property Details</h3>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <p class="text-sm font-medium text-gray-500">Building Size</p>
+                                <p class="text-2xl font-semibold text-sky-700">28,285 SF</p>
+                            </div>
+                             <div>
+                                <p class="text-sm font-medium text-gray-500">Lot Size</p>
+                                <p class="text-2xl font-semibold text-sky-700">10.7 Acres</p>
+                            </div>
+                             <div>
+                                <p class="text-sm font-medium text-gray-500">Office Area</p>
+                                <p class="text-2xl font-semibold text-sky-700">~5,000 SF</p>
+                            </div>
+                             <div>
+                                <p class="text-sm font-medium text-gray-500">Clear Height</p>
+                                <p class="text-2xl font-semibold text-sky-700">~25'</p>
+                            </div>
+                             <div>
+                                <p class="text-sm font-medium text-gray-500">Zoning</p>
+                                <p class="text-2xl font-semibold text-sky-700">HI</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow overflow-hidden">
+                    <img src="https://www.dropbox.com/scl/fi/231p124q5cp0weyb6olvw/PrimaryPhoto-1.jpg?rlkey=qwe9w880qag1e7qvejrbku9rn&raw=1" alt="Exterior of 803 S Eastern Blvd" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </section>
+
+        <section id="rental-analysis" class="mb-12 scroll-mt-24">
+            <h2 class="text-2xl font-bold mb-4">Rental Analysis</h2>
+             <div class="bg-white p-6 rounded-lg shadow mb-8">
+                <h3 class="text-lg font-semibold mb-4">Fayetteville Industrial Market Overview</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+                    <div>
+                        <p class="text-sm font-medium text-gray-500">Market Vacancy Rate</p>
+                        <p class="mt-1 text-3xl font-semibold text-sky-700">10.1%</p>
+                    </div>
+                    <div>
+                        <p class="text-sm font-medium text-gray-500">Market Asking Rent (NNN)</p>
+                        <p class="mt-1 text-3xl font-semibold text-sky-700">$7.52 / SF</p>
+                    </div>
+                    <div>
+                        <p class="text-sm font-medium text-gray-500">12-Month Rent Growth</p>
+                        <p class="mt-1 text-3xl font-semibold text-green-600">+3.2%</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow">
+                 <h3 class="text-lg font-semibold mb-2">Recommended Rental Rate</h3>
+                 <p class="text-gray-600 mb-4">Based on the on-market comparables and the subject property's features, a rental rate of **$5.00 - $6.00 / SF NNN** is recommended. This premium over some comparables is justified by the building's desirable clear height, significant office component, and large, functional lot.</p>
+                <div class="chart-container">
+                    <canvas id="rentalRateChart"></canvas>
+                </div>
+            </div>
+        </section>
+        
+        <section id="comps" class="mb-12 scroll-mt-24">
+            <h2 class="text-2xl font-bold mb-4">On-Market Rent Comparables</h2>
+            <div class="bg-white p-6 rounded-lg shadow overflow-x-auto">
+                <table class="w-full text-sm text-left" id="compsTable">
+                    <thead class="text-xs text-gray-700 uppercase bg-gray-50">
+                        <tr>
+                            <th scope="col" class="px-4 py-3">Address</th>
+                            <th scope="col" class="px-4 py-3">Size (SF)</th>
+                            <th scope="col" class="px-4 py-3">Clear Height</th>
+                            <th scope="col" class="px-4 py-3">Asking Rate ($/SF)</th>
+                            <th scope="col" class="px-4 py-3">Rate Type</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="sale-valuation" class="mb-12 scroll-mt-24">
+            <h2 class="text-2xl font-bold mb-4">Sale Valuation Analysis (Pro Forma)</h2>
+            <div class="bg-white p-6 rounded-lg shadow mb-8">
+                <h3 class="text-lg font-semibold mb-2">Valuation Assumptions</h3>
+                <p class="text-gray-600 mb-4">The following sale valuation is a pro forma analysis based on the property being leased at the recommended rate of **$5.50 per square foot NNN**. This results in a projected Net Operating Income (NOI) of **$155,568**.</p>
+                <p class="text-sm text-gray-500"><strong>Note:</strong> The final sale price is highly dependent on the achieved cap rate, which will vary based on the creditworthiness of the tenant and the specific terms of the lease.</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <div class="chart-container">
+                        <canvas id="saleValuationChart"></canvas>
+                    </div>
+                </div>
+                <div class="space-y-4">
+                    <div class="valuation-card bg-white p-4 rounded-lg shadow border-l-4 border-red-500">
+                        <h3 class="font-bold text-red-600">Low Estimate (9.0% Cap)</h3>
+                        <p class="text-2xl font-semibold">$1,725,000</p>
+                    </div>
+                    <div class="valuation-card bg-white p-4 rounded-lg shadow border-l-4 border-sky-600">
+                        <h3 class="font-bold text-sky-700">Expected Price (8.6% Cap)</h3>
+                        <p class="text-2xl font-semibold">$1,810,000</p>
+                    </div>
+                    <div class="valuation-card bg-white p-4 rounded-lg shadow border-l-4 border-green-500">
+                        <h3 class="font-bold text-green-600">High Estimate (8.0% Cap)</h3>
+                        <p class="text-2xl font-semibold">$1,945,000</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="recommendations" class="mb-12 scroll-mt-24">
+            <h2 class="text-2xl font-bold mb-4">Strategic Recommendations</h2>
+            <div class="bg-white rounded-lg shadow p-6">
+                <div id="marketing" class="tab-content">
+                    <h3 class="font-semibold text-lg mb-2">Recommended Asking Lease Rate</h3>
+                    <p class="text-3xl font-bold text-sky-700 mb-4">$5.50 / SF NNN</p>
+                    <h3 class="font-semibold text-lg mb-2">Target Audience</h3>
+                    <p class="mb-4">The ideal tenant is a logistics provider, last-mile distribution company, or a light manufacturer who can leverage the combination of warehouse space, ample office area, and a large lot for outdoor storage or fleet parking.</p>
+                    <h3 class="font-semibold text-lg mb-2">Marketing Channels</h3>
+                    <p class="mb-4">A comprehensive marketing campaign should include premium listings on industrial real estate platforms like CoStar and LoopNet, targeted email blasts to industrial brokers in the Southeast, and direct outreach to 3PLs and manufacturing companies in the region.</p>
+                    <h3 class="font-semibold text-lg mb-2">Key Selling Points</h3>
+                    <p>Marketing materials must highlight the rare combination of features: 25' clear height, substantial two-story office space, and an expansive 10.7-acre lot which is highly unusual for a building of this size. The Heavy Industrial (HI) zoning is also a significant advantage.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-white mt-12 py-4 border-t">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm text-gray-500">
+            <p>This is a Broker's Opinion of Value and should not be considered an appraisal. All data is for informational purposes only.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const propertyData = {
+                recommendedRate: 5.50,
+                marketRate: 7.52,
+                comps: [
+                    { address: '810 Bragg Blvd', sf: 15000, height: 'N/A', rate: 6.00, type: 'NNN' },
+                    { address: '107 Tom Starling Rd', sf: 50000, height: "32'", rate: 5.25, type: 'NNN' },
+                    { address: '4017 Dunn Rd', sf: 22000, height: 'N/A', rate: 4.00, type: 'MG' },
+                    { address: '4115 Legion Rd', sf: 45547, height: "17'", rate: 4.00, type: 'MG' },
+                    { address: '555 S Cool Spring St', sf: 18288, height: "28'7\"", rate: 3.50, type: 'NNN' },
+                    { address: '3224 Cedar Creek Rd', sf: 28755, height: "14'", rate: 3.50, type: 'Gross' },
+                    { address: '902 Southern Ave', sf: 22000, height: 'N/A', rate: 3.00, type: 'NNN' },
+                    { address: '458 Whitfield St', sf: 118359, height: "52'", rate: 3.25, type: 'NNN' }
+                ],
+                saleValuation: {
+                    low: 1725000,
+                    expected: 1810000,
+                    high: 1945000
+                }
+            };
+
+            function formatCurrency(value) {
+                return new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 2 }).format(value);
+            }
+             function formatCurrencyNoCents(value) {
+                return new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(value);
+            }
+
+            function initRentalRateChart() {
+                const ctx = document.getElementById('rentalRateChart').getContext('2d');
+                new Chart(ctx, {
+                    type: 'bar',
+                    data: {
+                        labels: ['Fayetteville Market Average', 'Subject Property (Recommended)'],
+                        datasets: [{
+                            label: 'Asking Rent ($/SF NNN)',
+                            data: [
+                                propertyData.marketRate,
+                                propertyData.recommendedRate
+                            ],
+                           backgroundColor: ['rgba(107, 114, 128, 0.6)', 'rgba(2, 132, 199, 0.6)'],
+                            borderColor: ['rgba(107, 114, 128, 1)','rgba(2, 132, 199, 1)'],
+                            borderWidth: 1
+                        }]
+                    },
+                    options: {
+                        indexAxis: 'y',
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: { legend: { display: false }, tooltip: { callbacks: { label: (c) => formatCurrency(c.raw) } } },
+                        scales: { x: { ticks: { callback: (v) => formatCurrency(v) }, min: 0 } }
+                    }
+                });
+            }
+            
+            function initSaleValuationChart() {
+                const ctx = document.getElementById('saleValuationChart').getContext('2d');
+                new Chart(ctx, {
+                    type: 'bar',
+                    data: {
+                        labels: ['Low (9.0% Cap)', 'Expected (8.6% Cap)', 'High (8.0% Cap)'],
+                        datasets: [{
+                            label: 'Sale Price ($)',
+                            data: [
+                                propertyData.saleValuation.low,
+                                propertyData.saleValuation.expected,
+                                propertyData.saleValuation.high
+                            ],
+                           backgroundColor: ['rgba(239, 68, 68, 0.6)', 'rgba(2, 132, 199, 0.6)', 'rgba(34, 197, 94, 0.6)'],
+                            borderColor: ['rgba(239, 68, 68, 1)','rgba(2, 132, 199, 1)','rgba(34, 197, 94, 1)'],
+                            borderWidth: 1
+                        }]
+                    },
+                    options: {
+                        indexAxis: 'y',
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: { legend: { display: false }, tooltip: { callbacks: { label: (c) => formatCurrencyNoCents(c.raw) } } },
+                        scales: { x: { ticks: { callback: (v) => formatCurrencyNoCents(v) }, min: 0 } }
+                    }
+                });
+            }
+
+            function populateCompsTable() {
+                const tableBody = document.querySelector('#compsTable tbody');
+                tableBody.innerHTML = '';
+                propertyData.comps.forEach(comp => {
+                    const row = document.createElement('tr');
+                    row.className = 'bg-white border-b';
+                    row.innerHTML = `
+                        <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">${comp.address}</td>
+                        <td class="px-4 py-3">${comp.sf.toLocaleString()}</td>
+                        <td class="px-4 py-3">${comp.height}</td>
+                        <td class="px-4 py-3">${formatCurrency(comp.rate)}</td>
+                        <td class="px-4 py-3">${comp.type}</td>
+                    `;
+                    tableBody.appendChild(row);
+                });
+            }
+            
+            initRentalRateChart();
+            initSaleValuationChart();
+            populateCompsTable();
+        });
+    </script>
+</body>
+</html>
